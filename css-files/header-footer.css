@@ -1,84 +1,89 @@
 /* STICKY HEADER + FOOTER*/
 html, body {
-    box-sizing: border-box;
-    height: 100%;
-    padding: 0;
-    margin: 0;
-  }
+  box-sizing: border-box;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+}
   
 body {
-    font-size: 2rem;
-    display: flex;
-    flex-direction: column;
-  }
+  font-size: 2rem;
+  display: flex;
+  flex-direction: column;
+}
   
 header.page-header, footer.page-footer {
-    flex-grow: 0;
-    flex-shrink: 0;
-    color: #000000;
-    background-color: #000000;
-    padding: 10px;
-  }
+  flex-grow: 0;
+  flex-shrink: 0;
+  color: #000000;
+  background-color: #000000;
+  padding: 10px;
+}
   
 main.page-body {
-    flex-grow: 1;
-    padding: 0 10px;
-    background-color: #000000;
-    color: #000000;
-  }
+  flex-grow: 1;
+  padding: 0 10px;
+  background-color: #000000;
+  color: #000000;
+}
 
-  .page-header {
-    display: flex;
-  }
+.page-header {
+  display: flex;
+}
 
 /* END STICKY HEADER + FOOTER*/
 
 /* LOGO HERE */
 
-  .logo-pic-header {
-    width: 150px;
-    height: 100px;
-    background-image: url(../media/logo.png);
-    background-size: cover;
-    background-position: center;
-  }
+.logo-pic-header {
+  width: 150px;
+  height: 100px;
+  background-image: url(../media/logo.png);
+  background-size: cover;
+  background-position: center;
+}
 
 /* END LOGO HERE */
 
 /* BUTTON CODE HERE*/
 
 .buttom-header {
-    background-color: #f00000;
-    border: none;
-    cursor: pointer;
-    font-size: 1rem;
-    border-radius: 5px;
-    height: 50px;
-    width: 150px;
-    margin-top: 25px;
-    margin-left: 20px;
-  }
+  background-color: #f00000;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 5px;
+  height: 50px;
+  width: 150px;
+  margin-top: 25px;
+  margin-left: 20px;
+}
 
-  .logo-pic-header {
-    margin-right: 850px;
-  }
+.logo-pic-header {
+  margin-right: 850px;
+}
 
-  .buttom-header p {
-    font-size: 15px;
-    height: 40px;
-    width: 140px;
-  }
+.buttom-header p {
+  font-size: 15px;
+  height: 40px;
+  width: 140px;
+}
 
 .buttom-header a {
-    position: center;
-    height: 30px;
+  position: center;
+  height: 30px;
  }
 
 /* END BUTTON CODE HERE*/
 
 
 /* FOOTER CODE HERE */
-.main-text-here-footer h2 {
+
+footer {
+  display: flex;
+}
+
+.main-text-here-footer h2, .info-footer p {
     color:#ffffff;
 }
 
