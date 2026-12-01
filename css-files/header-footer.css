@@ -48,7 +48,7 @@ main.page-body {
 /* BUTTON CODE HERE*/
 
 .buttom-header {
-  background-color: #f00000;
+  background-color: #000000;
   border: none;
   cursor: pointer;
   font-size: 1rem;
@@ -72,6 +72,8 @@ main.page-body {
 .buttom-header a {
   position: center;
   height: 30px;
+  text-decoration: none;
+  color: #7ed957;
  }
 
 /* END BUTTON CODE HERE*/
@@ -84,11 +86,12 @@ footer {
 }
 
 .main-text-here-footer h2, .info-footer p {
-  color:#ffffff;
+  color:#7ed957;
 }
 
 .main-text-here-footer h2 {
   font-size: 30px;
+  margin-left: 20px;
 }
 
 .info-footer p {
@@ -99,6 +102,21 @@ footer {
   border-radius: 15px;
   height: 50px;
   width: 150px;
+}
+
+.info-footer, .footer-choices {
+  margin-left: 300px;
+  margin-top: 15px;
+}
+
+.footer-buttom {
+  margin-left: 50px;
+  background-color: #000000;
+}
+
+.footer-choices a {
+  text-decoration: none;
+  color: #7ed957;
 }
 
 /* END FOOTER CODE HERE */
