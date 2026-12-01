@@ -15,7 +15,7 @@ body {
 header.page-header, footer.page-footer {
     flex-grow: 0;
     flex-shrink: 0;
-    color: #fafafa;
+    color: #000000;
     background-color: #000000;
     padding: 10px;
   }
@@ -23,7 +23,7 @@ header.page-header, footer.page-footer {
 main.page-body {
     flex-grow: 1;
     padding: 0 10px;
-    background-color: #c7caff;
+    background-color: #000000;
     color: black;
   }
 
@@ -48,16 +48,28 @@ main.page-body {
 /* BUTTON CODE HERE*/
 
 .buttom-header {
-    background-color: #c7caff;
+    background-color: #f00000;
     border: none;
-    padding: 10px 20px;
     cursor: pointer;
     font-size: 1rem;
     border-radius: 5px;
+    height: 50px;
+    width: 150px;
   }
 
   .logo-pic-header {
     margin-right: 500px;
+  }
+
+  .buttom-header p {
+    font-size: 15px;
+    height: 40px;
+    width: 140px;
+  }
+
+  .buttom-header a {
+    position: center;
+    height: 30px;
   }
 
 /* END BUTTON CODE HERE*/
