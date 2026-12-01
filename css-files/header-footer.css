@@ -55,10 +55,12 @@ main.page-body {
     border-radius: 5px;
     height: 50px;
     width: 150px;
+    margin-top: 25px;
+    margin-left: 20px;
   }
 
   .logo-pic-header {
-    margin-right: 500px;
+    margin-right: 850px;
   }
 
   .buttom-header p {
