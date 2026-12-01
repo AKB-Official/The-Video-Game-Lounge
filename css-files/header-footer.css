@@ -1,0 +1,122 @@
+/* STICKY HEADER + FOOTER*/
+html, body {
+  box-sizing: border-box;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+}
+  
+body {
+  font-size: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+  
+header.page-header, footer.page-footer {
+  flex-grow: 0;
+  flex-shrink: 0;
+  color: #000000;
+  background-color: #000000;
+  padding: 10px;
+}
+  
+main.page-body {
+  flex-grow: 1;
+  padding: 0 10px;
+  background-color: #000000;
+  color: #000000;
+}
+
+.page-header {
+  display: flex;
+}
+
+/* END STICKY HEADER + FOOTER*/
+
+/* LOGO HERE */
+
+.logo-pic-header {
+  width: 150px;
+  height: 100px;
+  background-image: url(../media/logo.png);
+  background-size: cover;
+  background-position: center;
+}
+
+/* END LOGO HERE */
+
+/* BUTTON CODE HERE*/
+
+.buttom-header {
+  background-color: #000000;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 15px;
+  height: 50px;
+  width: 150px;
+  margin-top: 25px;
+  margin-left: 20px;
+}
+
+.logo-pic-header {
+  margin-right: 850px;
+}
+
+.buttom-header p {
+  font-size: 15px;
+  height: 40px;
+  width: 140px;
+}
+
+.buttom-header a {
+  position: center;
+  height: 30px;
+  text-decoration: none;
+  color: #7ed957;
+ }
+
+/* END BUTTON CODE HERE*/
+
+
+/* FOOTER CODE HERE */
+
+footer {
+  display: flex;
+}
+
+.main-text-here-footer h2, .info-footer p {
+  color:#7ed957;
+}
+
+.main-text-here-footer h2 {
+  font-size: 30px;
+  margin-left: 20px;
+}
+
+.info-footer p {
+  font-size: 15px;
+}
+
+.footer-buttom {
+  border-radius: 15px;
+  height: 50px;
+  width: 150px;
+}
+
+.info-footer, .footer-choices {
+  margin-left: 300px;
+  margin-top: 15px;
+}
+
+.footer-buttom {
+  margin-left: 50px;
+  background-color: #000000;
+}
+
+.footer-choices a {
+  text-decoration: none;
+  color: #7ed957;
+}
+
+/* END FOOTER CODE HERE */
