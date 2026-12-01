@@ -32,3 +32,107 @@ main.page-body {
   }
 
 /* END STICKY HEADER + FOOTER*/
+
+/* NAME OF THE MUSEUM HEADER */
+.left-side-header h1 {
+  font-size: 40px;
+}
+
+.left-side-header a {
+  text-decoration: none;
+  color: #000000;
+}
+
+/* END NAME OF THE MUSEUM HEADER */
+
+/* NAV BAR HEADER */
+.menu-header {
+  margin-left: 500px;
+  margin-top: 25px;
+}
+
+.button-header {
+  width: 150px;
+  height: 50px;
+  background-color: #c7caff;
+  border-radius: 20px;
+  border: 2px solid #8187f7;
+}
+
+.menu-header-text {
+  font-size: 20px;
+  position: center;
+  margin-top: 10px;
+}
+
+.menu-header-text a {
+  text-decoration: none;
+  color: #000000;
+}
+
+/* END NAV BAR HEADER */
+
+/* FOOTER */
+.page-footer {
+  display: flex;
+}
+
+.footer-nav-one, .footer-nav-two, .footer-nav-three {
+  width: 200px;
+  text-align: center;
+}
+
+.opening-hours-footer {
+  width: 400px;
+  text-align: center;
+}
+
+.footer-nav-one h1, .footer-nav-two h1, .footer-nav-three h1, .opening-hours-footer h1{
+  color: #000000;
+  font-size: 25px;
+}
+
+.footer-nav-one a, .footer-nav-two a, .footer-nav-three a {
+  text-decoration: none;
+  color: #000000;
+  text-align: center;
+}
+
+.page-footer p {
+  font-size: 15px;
+}
+
+.opening-hours-text-footer {
+  color: #000000;
+}
+
+.footer-nav-one {
+  margin-left: 50px;
+}
+
+.footer-nav-two, .footer-nav-three, .opening-hours-footer {
+  margin-left: 150px;
+}
+
+/* END FOOTER */
+
+/* EFFECTS */
+.page-footer a:hover {
+  color: #640176;
+  font-size: 20px;
+}
+
+.page-footer a:visited{
+  color: #8187f7;
+}
+
+.button-header:hover{
+  background-color: #d502fb;
+  border: 2px solid #640176;
+}
+
+.button-header a:hover {
+  color: #ffffff;
+}
+
+/* END EFFECTS */
