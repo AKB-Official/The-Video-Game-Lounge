@@ -52,7 +52,7 @@ main.page-body {
   border: none;
   cursor: pointer;
   font-size: 1rem;
-  border-radius: 5px;
+  border-radius: 15px;
   height: 50px;
   width: 150px;
   margin-top: 25px;
@@ -93,6 +93,12 @@ footer {
 
 .info-footer p {
   font-size: 15px;
+}
+
+.footer-buttom {
+  border-radius: 15px;
+  height: 50px;
+  width: 150px;
 }
 
 /* END FOOTER CODE HERE */
